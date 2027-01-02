@@ -14,7 +14,7 @@ type CommentRepository struct {
 	server *server.Server
 }
 
-func NewCommentRepository (server *server.Server) *CommentRepository {
+func NewCommentRepository(server *server.Server) *CommentRepository {
 	return &CommentRepository{server: server}
 }
 
